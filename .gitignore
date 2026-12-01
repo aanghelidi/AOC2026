@@ -36,5 +36,5 @@ setup.log
 _opam/
 
 # Make sure to exclude AOC files
-*.txt
-**/*.txt
+**/input.txt
+**/example.txt
