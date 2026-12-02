@@ -7,7 +7,7 @@ init day:
     ./init-day.sh {{day}}
 
 run day:
-    cd day{{day}} && dune exec ./main.exe
+    cd day{{day}} && ../_build/default/day{{day}}/main.exe
 
 watch:
     dune build --watch
