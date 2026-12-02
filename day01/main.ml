@@ -17,7 +17,7 @@ let by_count_ascending (_, a) (_, b) = compare a b
 let score ids = List.fold_left (fun acc (id, _) -> acc * id) 1 ids
 
 let () =
-  let counts = parse "day01/input.txt" |> count in
+  let counts = parse "input.txt" |> count in
 
   let ans = counts |> top by_count_descending 3 |> score in
   Printf.printf "Part 1: %d\n" ans;
