@@ -3,7 +3,8 @@ set -euo pipefail
 
 day="${1:?Usage: ./init-day.sh 02}"
 dir="day$day"
-year="${AOC_YEAR:-2026}" : "${AOC_SESSION:?Set AOC_SESSION in .env}"
+year="${AOC_YEAR:-2026}"
+: "${AOC_SESSION:?Set AOC_SESSION in .env}"
 
 mkdir -p "$dir"
 if [[ ! -f $dir/dune ]]; then
